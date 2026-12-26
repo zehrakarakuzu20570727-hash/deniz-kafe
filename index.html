@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deniz Kafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#menu">Menümüz</a>
+    <a href="#iletisim">İletişim</a>
+</nav>
+
+<h1>Deniz Kafe'ye Hoş Geldiniz</h1>
+
+<section class="hero">
+    <img
+        src="https://images.unsplash.com/photo-1445116572660-236099ec97a0"
+        alt="Sıcak ve modern kafe"
+        class="cafe-image"
+        >
+    <h2>Her Yudumda Mutluluk</h2>
+    <p>Günün yorgunluğuna lezzetli bir mola verin.</p>
+    <a href="#menu" class="hero-button">Menümüzü Keşfet</a>
+</section>
+    <h2>Her Yudumda Mutluluk</h2>
+    <p>Günün yorgunluğuna lezzetli bir mola verin.</p>
+    <a href="#menu" class="hero-butto
+    <h1>Deniz Kafe'ye Hoş Geldiniz</h1>
+
+    <p>Günün en güzel kahvesi burada!</p>
+
+    <section class="about-section" id="hakkimizda">
+    <h2>Hakkımızda</h2>
+    <p>Deniz Kafe olarak misafirlerimize sıcak, samimi ve huzurlu bir ortam sunuyoruz.</p>
+    <p>Özenle hazırlanan kahvelerimiz ve lezzetli ikramlarımızla her gününüzü güzelleştirmek istiyoruz.</p>
+</section>
+
+    <section class="menu-section" id="menu">
+    <h2>Menümüz</h2>
+
+    <div class="menu-container">
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd" alt="Türk kahvesi" class="menu-image">
+            <h3>Türk Kahvesi</h3>
+            <p>Geleneksel kahve keyfi.</p>
+            <span>120 TL</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735" alt="Latte kahve" class="menu-image">
+            <h3>Latte</h3>
+            <p>Yumuşak içimli sütlü kahve.</p>
+            <span>150 TL</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213" alt="Cappuccino" class="menu-image">
+            <h3>Cappuccino</h3>
+            <p>Bol köpüklü kahve lezzeti.</p>
+            <span>160 TL</span>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3" alt="Bir bardak çay" class="menu-image">
+            <h3>Çay</h3>
+            <p>Taze demlenmiş klasik çay.</p>
+            <span>50 TL</span>
+        </div>
+    </div>
+</section>
+
+    <section class="contact-section" id="iletisim">
+    <h2>Bizimle İletişime Geçin</h2>
+    <p>Güzel bir kahve için sizi bekliyoruz.</p>
+
+    <div class="contact-box">
+        <p><strong>Adres:</strong> İstanbul, Türkiye</p>
+        <p><strong>Telefon:</strong> 05XX XXX XX XX</p>
+        <p><strong>Çalışma Saatleri:</strong> 09.00 - 22.00</p>
+    </div>
+
+    <a href="mailto:info@denizkafe.com" class="contact-button">
+        E-posta Gönder
+    </a>
+</section>
+<footer>
+    <p>© 2026 Deniz Kafe. Tüm hakları saklıdır.</p>
+    <p>Bir fincan kahve, güzel bir mola.</p>
+</footer>
+
+<script>
+    const menuButton = document.querySelector(".hero-button");
+
+    menuButton.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        document.querySelector("#menu").scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+</script>
+<a href="https://wa.me/905XXXXXXXXX" class="whatsapp-button" target="_blank">
+    WhatsApp ile İletişim
+</a>
+
+</body>
+</html>
