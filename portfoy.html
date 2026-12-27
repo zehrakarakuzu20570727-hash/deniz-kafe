@@ -2,225 +2,211 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Tasarım | Portföyüm</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Tasarım Portföyüm</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        html {
-            scroll-behavior: smooth;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #292929;
+    line-height: 1.6;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f1eb;
-            color: #333;
-            line-height: 1.7;
-        }
+header {
+    background: #20242c;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
 
-        nav {
-            background: #654321;
-            padding: 18px;
-            text-align: center;
-        }
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
+header p {
+    color: #dddddd;
+    font-size: 17px;
+}
 
-        nav a:hover {
-            color: #e6c9a8;
-        }
+nav {
+    background: #303640;
+    padding: 15px;
+    text-align: center;
+}
 
-        header {
-            padding: 90px 20px;
-            text-align: center;
-            background: #e9dfd2;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 13px;
+    font-size: 15px;
+}
 
-        header p {
-            color: #8b6b4a;
-            letter-spacing: 4px;
-            font-size: 13px;
-            font-weight: bold;
-        }
+section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 20px;
+}
 
-        header h1 {
-            color: #654321;
-            font-size: 40px;
-            margin: 20px 0;
-        }
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
 
-        header .intro {
-            max-width: 600px;
-            margin: auto;
-            font-size: 17px;
-        }
+.intro {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
 
-        .projects {
-            padding: 65px 20px;
-            text-align: center;
-        }
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
 
-        .projects h2,
-        #iletisim h2 {
-            color: #654321;
-            font-size: 30px;
-            margin-bottom: 30px;
-        }
+.project {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
 
-        .project-card {
-            background: white;
-            max-width: 550px;
-            margin: auto;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-        }
+.project-content {
+    padding: 25px;
+}
 
-        .project-image {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
+.project h3 {
+    margin-bottom: 10px;
+    font-size: 21px;
+}
 
-        .project-card h3 {
-            color: #654321;
-            font-size: 25px;
-            margin: 15px 0;
-        }
+.project p {
+    color: #666;
+    margin-bottom: 20px;
+}
 
-        .project-card p {
-            margin-bottom: 20px;
-        }
+.project a {
+    display: inline-block;
+    background: #303640;
+    color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+}
 
-        .button {
-            display: inline-block;
-            background: #654321;
-            color: white;
-            padding: 12px 24px;
-            border-radius: 8px;
-            text-decoration: none;
-            transition: 0.3s;
-        }
+.project a:hover {
+    background: #505b6b;
+}
 
-        .button:hover {
-            background: #8b6b4a;
-        }
+.contact {
+    text-align: center;
+    background: #e9ebef;
+    border-radius: 12px;
+    padding: 35px 20px;
+}
 
-        #iletisim {
-            background: #e9dfd2;
-            padding: 60px 20px;
-            text-align: center;
-        }
+footer {
+    background: #20242c;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
 
-        #iletisim p {
-            max-width: 550px;
-            margin: auto;
-        }
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
 
-        footer {
-            background: #654321;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 30px;
-            }
-
-            nav a {
-                margin: 0 7px;
-                font-size: 14px;
-            }
-
-            .project-card {
-                padding: 18px;
-            }
-
-            .project-image {
-                height: 180px;
-            }
-        }
-    </style>
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <nav>
-        <a href="#anasayfa">Ana Sayfa</a>
-        <a href="#projeler">Projelerim</a>
-        <a href="#iletisim">İletişim</a>
-    </nav>
+<header>
+    <h1>Web Tasarım Portföyüm</h1>
+    <p>İşletmeler için modern ve kullanışlı web siteleri</p>
+</header>
 
-    <header id="anasayfa">
-        <p>WEB TASARIM PORTFÖYÜ</p>
+<nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#projeler">Projelerim</a>
+    <a href="#iletisim">İletişim</a>
+</nav>
 
-        <h1>Modern ve Kullanışlı Web Siteleri</h1>
-
-        <div class="intro">
-            Küçük işletmeler için sade, şık ve mobil uyumlu
-            web siteleri hazırlıyorum.
-        </div>
-    </header>
-
-    <section class="projects" id="projeler">
-
-        <h2>Projelerim</h2>
-
-        <div class="project-card">
-
-            <img
-                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24"
-                alt="Kafe tasarımı"
-                class="project-image"
-            >
-
-            <h3>Deniz Kafe</h3>
-
-            <p>
-                Kafeler için hazırladığım modern ve mobil
-                uyumlu örnek web sitesi.
-            </p>
-
-            <a
-                href="https://zehrakarakuzu20570727-hash.github.io/deniz-kafe/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="button"
-            >
-                Projeyi İncele
-            </a>
-
-        </div>
-    </section>
-
-    <section id="iletisim">
-
-        <h2>İletişim</h2>
-
+<section id="anasayfa">
+    <div class="intro">
+        <h2>Merhaba!</h2>
         <p>
-            Web sitesi projeleri hakkında bilgi almak ve
-            çalışma taleplerinizi iletmek için iletişime geçebilirsiniz.
+            Küçük işletmeler için sade, modern ve mobil uyumlu
+            web sitesi tasarımları hazırlıyorum.
+            Aşağıda hazırladığım örnek projeleri inceleyebilirsiniz.
         </p>
+    </div>
+</section>
 
-    </section>
+<section id="projeler">
+    <h2>Projelerim</h2>
 
-    <footer>
-        <p>© 2026 Web Tasarım Portföyüm</p>
-    </footer>
+    <div class="projects">
+
+        <div class="project">
+            <div class="project-content">
+                <h3>Deniz Kafe</h3>
+                <p>
+                    Kafeler için menü, hakkımızda ve iletişim
+                    bölümleri bulunan örnek web sitesi tasarımı.
+                </p>
+                <a href="https://zehrakarakuzu20570727-hash.github.io/deniz-kafe/" target="_blank">
+                    Siteyi İncele
+                </a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-content">
+                <h3>Luna Beauty Studio</h3>
+                <p>
+                    Güzellik salonları için hizmetlerin ve
+                    iletişim bilgilerinin tanıtıldığı örnek web sitesi.
+                </p>
+                <a href="https://zehrakarakuzu20570727-hash.github.io/deniz-kafe/guzellik.html" target="_blank">
+                    Siteyi İncele
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="iletisim">
+    <div class="contact">
+        <h2>Birlikte Çalışalım</h2>
+        <p>
+            İşletmeniz için bir web sitesi tasarımı mı istiyorsunuz?
+            Projelerimi inceleyerek örnek çalışmalarımı görebilirsiniz.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Web Tasarım Portföyüm</p>
+</footer>
 
 </body>
 </html>
