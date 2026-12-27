@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Beauty Studio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #faf6f5;
+            color: #39302f;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 24px;
+            color: #a56f79;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #493c3d;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #b47d88;
+        }
+
+        .hero {
+            min-height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 70px 20px;
+            background:
+                linear-gradient(rgba(35,20,25,.35), rgba(35,20,25,.35)),
+                url("https://images.unsplash.com/photo-1600948836101-f9ffda59d250")
+                center/cover;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #b47d88;
+            color: white;
+            padding: 13px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: .3s;
+        }
+
+        .button:hover {
+            background: #925e68;
+        }
+
+        .about {
+            padding: 75px 20px;
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .about h2,
+        .services h2,
+        .contact h2 {
+            color: #a56f79;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            padding: 70px 8%;
+            background: #f1e6e5;
+            text-align: center;
+        }
+
+        .service-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.05);
+        }
+
+        .service-card h3 {
+            color: #a56f79;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            font-size: 14px;
+        }
+
+        .contact {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        footer {
+            background: #493c3d;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .service-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">LUNA</div>
+
+        <div>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#hizmetler">Hizmetler</a>
+            <a href="#iletisim">İletişim</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="anasayfa">
+        <div>
+            <h1>Luna Beauty Studio</h1>
+            <p>Kendinize ayırdığınız özel bir zaman.</p>
+            <a href="#hizmetler" class="button">Hizmetlerimizi Keşfedin</a>
+        </div>
+    </section>
+
+    <section class="about" id="hakkimizda">
+        <h2>Hakkımızda</h2>
+
+        <p>
+            Luna Beauty Studio'ya hoş geldiniz.
+            Sakin ve konforlu ortamımızda kişisel bakım
+            ve güzellik hizmetlerini bir araya getiriyoruz.
+        </p>
+    </section>
+
+    <section class="services" id="hizmetler">
+        <h2>Hizmetlerimiz</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Cilt Bakımı</h3>
+                <p>Kişisel bakım ve cilt temizliği hizmetleri.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Manikür</h3>
+                <p>El ve tırnak bakım hizmetleri.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Makyaj</h3>
+                <p>Özel günler için makyaj hizmetleri.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="iletisim">
+        <h2>İletişim</h2>
+
+        <p>Adres: İstanbul (Örnek adres)</p>
+        <p>Telefon: 05XX XXX XX XX</p>
+        <p>E-posta: info@lunabeauty.com</p>
+
+        <a href="mailto:info@lunabeauty.com" class="button">
+            Bize Ulaşın
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Luna Beauty Studio</p>
+        <p>Güzelliğe ve bakıma ayrılan özel bir zaman.</p>
+    </footer>
+
+</body>
+</html>
